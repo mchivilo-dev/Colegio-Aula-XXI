@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aula-red: #EF3535;
+  --color-aula-yellow: #F2B733;
+  --color-aula-blue: #2455BB;
+  --color-aula-dark: #1D1D1B;
+  --color-aula-gray: #BABABA;
+  --color-aula-darkred: #9D3135;
+  --color-aula-orange: #EA7735;
+  --color-aula-green: #597D73;
+  
+  --font-sans: "Kumbh Sans", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fafaf9; /* stone-50 */
+  color: var(--color-aula-dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
